@@ -1,0 +1,15 @@
+body{
+    width: 80%;
+    margin: 0 auto;
+}
+
+label{
+    font-weight: 600;
+}
+button{
+    width: fit-content;
+    height: fit-content;
+    padding: 10px;
+    margin-top:10px;
+    margin-bottom: 60px;
+}
