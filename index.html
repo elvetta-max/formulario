@@ -5,51 +5,53 @@
     <meta charset="UTF-8">
     <link rel="stylesheet" href="css/main.css">
     <title>ABCFIT</title>
+    <link rel="stylesheet" href="css/main.css">
 </head>
 
 <body>
     <h1>Registro en ABCFIT</h1>
 
-    <form action="#" method="post">
+    <form id="formulario">
         <fieldset>
             <legend>Datos personales</legend>
 
             <label for="nombre">Nombre:</label>
-            <input type="text" id="nombre" placeholder="Escribe tu nombre" tabindex="1" autofocus><br><br>
+            <input type="text" id="nombre" placeholder="Escribe tu nombre" tabindex="1" autofocus> 
 
             <label for="apellidos">Apellidos:</label>
-            <input type="text" id="apellidos" name="apellidos" placeholder="Escribe tus apellidos" tabindex="2"><br><br>
+            <input type="text" id="apellidos" name="apellidos" placeholder="Escribe tus apellidos" tabindex="2"> 
 
             <label for="edad">Edad:</label>
-            <input type="number" id="edad"  placeholder="Tu edad" ><br><br>
+            <input type="number" id="edadd" placeholder="Tu edad"> 
 
             <label>Sexo:</label>
-            <input type="radio" id="masculino"  value="masculino" tabindex="4">
+            <input type="radio" id="masculino" value="masculino" tabindex="4">
             <label for="masculino">Masculino</label>
-            <input type="radio" id="femenino"  value="femenino" tabindex="5">
+            <input type="radio" id="femenino" value="femenino" tabindex="5">
             <label for="femenino">Femenino</label>
-          <br><br>
+             
             <input type="checkbox" id="socio" name="socio" value="si" tabindex="7">
-            <label for="socio">Me siento del club</label><br><br>
+            <label for="socio">Me siento del club</label> 
 
-            <label for="sobre_ti">Escribe algo sobre tí:</label><br>
+            <label for="sobre_ti">Escribe algo sobre ti:</label><br>
             <textarea id="sobre_ti" placeholder="Cuentanos algo sobre ti..." tabindex="8" rows="6"
-                cols="50"></textarea><br><br>
+                cols="50"></textarea> 
         </fieldset>
 
         <fieldset>
             <legend>Datos de contacto</legend>
 
             <label for="email">Correo electronico:</label>
-            <input type="email" id="email" placeholder="ejemplo@correo.com" tabindex="9"><br><br>
+            <input type="email" id="email" placeholder="ejemplo@correo.com" tabindex="9"> 
 
             <label for="telefono">Telefono:</label>
-            <input type="tel" id="telefono" placeholder="123456789" tabindex="10"><br><br>
+            <input type="tel" id="telefono" placeholder="123456789" tabindex="10"> 
         </fieldset>
 
-        <button type="submit" tabindex="11">Registrar</button>
-        <button type="reset" tabindex="12">Limpiar Formulario</button>
+        <input type="submit" value="Registrar"></input>
+        <input type="reset" value="Limpiar Formulario"></input>
     </form>
+    <script src="script.js"></script>
 </body>
 
 </html>
